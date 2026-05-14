@@ -1,0 +1,6 @@
+#!/home/shitalamrutkar/Documents/dag-airflow/ai-pocs/airflow-ml-pipelines/airflow-venv/bin/python3
+import sys
+from connexion.cli import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

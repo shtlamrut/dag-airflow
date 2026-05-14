@@ -1,0 +1,11 @@
+model:
+  name: llama2
+  endpoint: http://llama2-service:8000
+
+pipeline:
+  batch_size: 8
+  retries: 2
+
+resources:
+  cpu: "2"
+  memory: "4Gi"
